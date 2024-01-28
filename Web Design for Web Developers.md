@@ -15,4 +15,9 @@ The sections are listed and organized in this as they were presenting during the
 ## Section/Modules Listing
 
 1. [The 25+ Guidelines of Amazing Web Design](./The-25-guidelines-of-web-Design)
-2. [Course Summary](./Course-summary)
+
+This section is focused in presenting a set of guidelines to help front-end developers in creating consistent and beautiful designs for their websites.
+
+1. [Course Summary](./Course-summary)
+
+This section is focused in sumarizing the key elements of the previous section.
