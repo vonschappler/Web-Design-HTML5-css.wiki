@@ -1,5 +1,3 @@
-## Conclusion
-
 This course was short course, with the main ojective o providing some insights to help not only starters, but also veterans, in creating better websites by following the provided guidelines presented on it.
 
 Leaning things like how to use **typography** on a webdesign by selecting the right fonts and providing the correct **spacing**, selecting the best colors, offering the best **image treatment** are important things to consider.
